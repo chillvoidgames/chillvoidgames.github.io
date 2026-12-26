@@ -1,0 +1,17 @@
+@font-face { font-family: Baloo; src: url(baloo.ttf); font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff7e8; color: #2a2c38; font: 17px/1.6 system-ui, sans-serif; }
+body::before { content: ""; display: block; height: 28px; background: repeating-linear-gradient(90deg, #e8543a 0 40px, #fff 40px 80px); border-bottom: 4px solid #2a2c38; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; }
+h1, h2 { font-family: Baloo, system-ui, sans-serif; font-weight: 400; line-height: 1.2; text-wrap: balance; }
+h1 { font-size: 38px; margin: 16px 0 8px; }
+h2 { font-size: 25px; margin: 36px 0 8px; }
+a { color: #1c6b41; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid #ffc226; outline-offset: 2px; }
+li { margin: 6px 0; }
+img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.table { overflow-x: auto; }
+table { width: 100%; min-width: 560px; border-collapse: collapse; background: #fff; font-size: 16px; }
+th, td { padding: 12px; border: 1px solid #e0d6c0; text-align: left; vertical-align: top; }
+th { background: #ffc226; }
+.quiet { color: #62646f; }
